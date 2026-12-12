@@ -13,13 +13,28 @@ I enjoy turning electronics concepts into practical working prototypes. My curre
 
 ---
 
-🛠️ Technologies & Tools
+## 🛠️ Technologies & Tools
 
-Microcontrollers: Arduino, ESP8266
-Sensors & Modules: DHT22, GPS modules and common sensor interfaces
-IoT & Connectivity: Wi-Fi, ThingSpeak
-Programming: Arduino C/C++ (project-level)
-Mapping & Visualization: HTML, CSS, JavaScript, OpenStreetMap
+### 💻 Microcontrollers
+- Arduino Uno
+- ESP8266
+- ESP32 (Learning)
+
+### 🔌 Sensors & Modules
+- DHT22
+- GPS Modules
+- Sensor Interfacing
+
+### 🌐 IoT & Connectivity
+- Wi-Fi Communication
+- ThingSpeak
+- OpenStreetMap
+
+### 👨‍💻 Programming & Web
+- Arduino C/C++
+- HTML5
+- CSS3
+- JavaScript (Basic)
 
 ---
 
