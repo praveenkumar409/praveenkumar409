@@ -40,6 +40,19 @@ I enjoy turning electronics concepts into practical working prototypes. My curre
 
 🚀 Featured Projects
 
+🏠 ESP8266 IoT Home Automation
+
+A four-channel home automation prototype using NodeMCU ESP8266, Blynk IoT and an active-LOW relay module.
+
+- Four independent relay outputs.
+- Blynk IoT mobile dashboard.
+- Wi-Fi-based appliance control.
+- Individual control through virtual pins V1–V4.
+- Hardware documentation and circuit diagram.
+
+Repository: [ESP8266-IoT-Home-Automation](https://github.com/praveenkumar409/ESP8266-IoT-Home-Automation)
+
+
 🚍 GPS-Based Bus Tracking System
 
 A GPS tracking prototype that sends location data through an ESP8266 to ThingSpeak and displays it on a web map using OpenStreetMap.
