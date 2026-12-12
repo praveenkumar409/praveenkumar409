@@ -1,3 +1,5 @@
+![Praveen Kumar - ECE](praveen_github_banner.png)
+
 Hi, I'm Praveen Kumar 👋
 
 Electronics & Communication Engineering Student | Embedded Systems & IoT Enthusiast
