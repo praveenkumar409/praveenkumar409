@@ -1,5 +1,3 @@
-## Hi there 👋
-
 Hi, I'm Praveen Kumar 👋
 
 Electronics & Communication Engineering Student | Embedded Systems & IoT Enthusiast
