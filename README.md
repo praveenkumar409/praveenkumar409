@@ -1,16 +1,65 @@
 ## Hi there 👋
 
-<!--
-**praveenkumar409/praveenkumar409** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi, I'm Praveen Kumar 👋
 
-Here are some ideas to get you started:
+Electronics & Communication Engineering Student | Embedded Systems & IoT Enthusiast
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy turning electronics concepts into practical working prototypes. My current focus is on microcontrollers, sensor interfacing, wireless communication and IoT-based monitoring systems.
+
+- 🎓 Background: Electronics and Communication Engineering
+- 🔧 Interested in: Embedded Systems, IoT and hardware–software integration
+- 🌱 Currently exploring: ESP8266/ESP32, Arduino and connected sensor systems
+- 🚀 Goal: Build reliable, useful electronics prototypes and strengthen my core engineering skills
+
+---
+
+🛠️ Technologies & Tools
+
+Microcontrollers: Arduino, ESP8266
+Sensors & Modules: DHT22, GPS modules and common sensor interfaces
+IoT & Connectivity: Wi-Fi, ThingSpeak
+Programming: Arduino C/C++ (project-level)
+Mapping & Visualization: HTML, CSS, JavaScript, OpenStreetMap
+
+---
+
+🚀 Featured Projects
+
+🚍 GPS-Based Bus Tracking System
+
+A GPS tracking prototype that sends location data through an ESP8266 to ThingSpeak and displays it on a web map using OpenStreetMap.
+
+- GPS data acquisition and processing
+- Cloud data communication using ThingSpeak
+- Browser-based map visualization
+
+Repository: "GPS-Based-Bus-Tracking-System" (https://github.com/praveenkumar409/GPS-Based-Bus-Tracking-System)
+
+🌦️ ESP8266 DHT22 Weather Monitoring
+
+An IoT weather-monitoring prototype that measures temperature and humidity using a DHT22 sensor and sends readings to ThingSpeak.
+
+- Temperature and humidity sensing
+- ESP8266 Wi-Fi connectivity
+- ThingSpeak data logging and visualization
+
+Repository: "ESP8266-DHT22-Weather-Monitoring" (https://github.com/praveenkumar409/ESP8266-DHT22-Weather-Monitoring)
+
+---
+
+📌 What I'm Working Towards
+
+- Developing more practical embedded systems projects
+- Improving circuit design, debugging and documentation
+- Learning more about ESP32 and connected devices
+- Building a portfolio of tested, well-documented ECE projects
+
+---
+
+🤝 Connect
+
+- GitHub: "@praveenkumar409" (https://github.com/praveenkumar409)
+
+---
+
+Always learning, building and improving — one prototype at a time.
