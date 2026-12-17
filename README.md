@@ -61,7 +61,7 @@ A GPS tracking prototype that sends location data through an ESP8266 to ThingSpe
 - Cloud data communication using ThingSpeak
 - Browser-based map visualization
 
-Repository: [GPS-Based-Bus-Tracking-System] (https://github.com/praveenkumar409/GPS-Based-Bus-Tracking-System)
+Repository: [GPS-Based-Bus-Tracking-System](https://github.com/praveenkumar409/GPS-Based-Bus-Tracking-System)
 
 🌦️ ESP8266 DHT22 Weather Monitoring
 
@@ -71,7 +71,7 @@ An IoT weather-monitoring prototype that measures temperature and humidity using
 - ESP8266 Wi-Fi connectivity
 - ThingSpeak data logging and visualization
 
-Repository: [ESP8266-DHT22-Weather-Monitoring] (https://github.com/praveenkumar409/ESP8266-DHT22-Weather-Monitoring)
+Repository: [ESP8266-DHT22-Weather-Monitoring](https://github.com/praveenkumar409/ESP8266-DHT22-Weather-Monitoring)
 
 ---
 
